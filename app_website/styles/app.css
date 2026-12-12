@@ -5,19 +5,48 @@
 @theme {
   --font-display: "Inter", sans-serif;
 
-  --text-display: 80px;
-  --text-h1: 58.1px;
-  --text-h2: 37.6px;
-  --text-h3: 30.3px;
+  --text-h1: 31.1px;
+  --text-h2: 31.1px;
+  --text-h3: 21.6px;
+  --text-body: 18px;
   --text-button: 24.4px;
-  --text-body: 19.6px;
+
+  --color-primary: #FFFFFF;
+  --color-primary-inverse: #202833;
+  --color-secondary: #000000;
+  --color-secondary-inverse: #FFFFFF;
+  --color-tertiary: #595959;
+  --color-accent: #FA6400;
+  --color-border: #E9E9E9;
+  --color-text: #000000;
+  --color-text-muted: #595959;
+  --color-text-inverse: #FFFFFF;
+  --color-error: #FF0000;
+
+  /* SPACING */
+  --spacing-space-1: 4px;
+  --spacing-space-2: 8px;
+  --spacing-space-3: 16px;
+  --spacing-space-4: 24px;
+  --spacing-space-5: 32px;
+  --spacing-space-6: 40px;
+  --spacing-space-7: 48px;
+  --spacing-space-8: 64px;
+  --spacing-space-9: 80px;
+  --spacing-space-10: 96px;
 }
 
 @layer base {
+  html {
+    min-height: 100%;
+  }
+
   body {
+    min-height: 100vh;
     font-family: var(--font-display);
     font-size: var(--text-body);
-    font-weight: 300;
+    font-weight: 500;
+    line-height: normal;
   }
 
   h1 {
@@ -47,42 +76,74 @@
 
 @custom-variant theme-contrast (&:where([data-theme="contrast"] *));
 
-@theme {
-  --color-primary: #ffffff;
-  --color-primary-inverse: #202833;
-  --color-secondary: #000000;
-  --color-secondary-inverse: #ffffff;
-  --color-tertiary: #595959;
-  --color-accent: #fa6400;
-  --color-border: #d5dce5;
-  --color-text: #000000;
-  --color-text-muted: #595959;
-  --color-text-inverse: #ffffff;
-  --color-error: #ff0000;
-
-  --spacing-space-1: 4px;
-  --spacing-space-2: 8px;
-  --spacing-space-3: 16px;
-  --spacing-space-4: 24px;
-  --spacing-space-5: 32px;
-  --spacing-space-6: 40px;
-  --spacing-space-7: 48px;
-  --spacing-space-8: 64px;
-  --spacing-space-9: 80px;
-  --spacing-space-10: 96px;
-}
-
 [data-theme="dark"] {
   --color-primary: #202833;
-  --color-primary-inverse: #ffffff;
-  --color-secondary: #ffffff;
+  --color-primary-inverse: #FFFFFF;
+  --color-secondary: #FFFFFF;
   --color-secondary-inverse: #000000;
   --color-tertiary: #969696;
-  --color-text: #ffffff;
+  --color-accent: #FA6400;
+  --color-border: #E9E9E9;
+  --color-text: #FFFFFF;
   --color-text-muted: #969696;
   --color-text-inverse: #000000;
+  --color-error: #FF0000;
+}
+
+[data-theme="contrast"] {
+  --color-primary: #363636;
+  --color-primary-inverse: #FFFFFF;
+  --color-secondary: #FFFFFF;
+  --color-secondary-inverse: #FFFFFF;
+  --color-tertiary: #FFFFFF;
+  --color-accent: #FFFFFF;
+  --color-border: #FFFFFF;
+  --color-text: #000000;
+  --color-text-muted: #FFFFFF;
+  --color-text-inverse: #FFFFFF;
+  --color-error: #FFFFFF;
 }
 
 :root {
   --rule: 1.5px;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+  column-gap: 8px;
+  padding-inline: 24px;
+}
+
+@media (min-width: 768px) {
+  :root {
+    .grid-container {
+      display: grid;
+      grid-template-columns:
+        repeat(8, minmax(0, 1fr));
+      column-gap: 16px;
+      padding-inline: 32px;
+    }
+  }
+}
+
+/* DESKTOP */
+@media (min-width: 1024px) {
+  :root {
+    .grid-container {
+      display: grid;
+      grid-template-columns:
+        repeat(12, minmax(0, 1fr));
+      column-gap: 24px;
+      padding-inline: 64px;
+    }
+
+    --text-display: 80px;
+    --text-h1: 58.1px;
+    --text-h2: 37.6px;
+    --text-h3: 30.3px;
+    --text-button: 24.4px;
+    --text-body: 19.6px;
+  }
 }

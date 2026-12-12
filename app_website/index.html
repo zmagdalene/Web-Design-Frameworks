@@ -13,17 +13,22 @@
   <link rel="stylesheet" href="assets/app.css" />
 </head>
 
-<body class="bg-[url('/images/homepage.png')] bg-[length:100%_100%] bg-center bg-no-repeat w-screen h-screen">
-  <header class="opacity-50">
-    <div class="flex justify-between items-start bg-primary py-space-3">
-      <div class="flex items-center pl-space-6">
-        <img src="images/logo.svg" alt="logo">
+<body class="bg-white">
+  <header class="bg-white px-space-4 sticky top-0">
+    <nav class="flex justify-between h-space-9">
+      <div class="flex items-center">
+        <img src="images/logo.svg" alt="logo" class="w-space-6">
         <h3 class="font-bold">Nav</h3>
         <h3>See</h3>
       </div>
 
-      <div class="flex items-center gap-space-8 p-space-2">
-        <div class="flex gap-space-9">
+      <div class="flex items-center gap-space-2">
+        <h3>Menu</h3>
+        <img src="images/menu.svg" alt="menuBars">
+      </div>
+
+      <div class="hidden flex">
+        <div class="flex">
           <p>Explore</p>
           <p>Features</p>
           <p>Routes</p>
@@ -34,12 +39,41 @@
           <button>SignUp</button>
         </div>
       </div>
-    </div>
+    </nav>
   </header>
 
-  <main class="grid grid-cols-12 hidden">
-    <section class="col-span-full">
-      <img src="images/hero.png" alt="hero" class="w-full h-[70vh]">
+  <main class="min-h-screen">
+    <section class="min-h-screen">
+      <div class="bg-[url('/images/hero.png')] bg-center bg-no-repeat bg-top w-full h-[50vh] flex items-end">
+        <div class="bg-white w-[80vw] pl-space-4 rounded-t-4xl pt-space-2">
+          <img src="images/logoIcon.svg" alt="logoIcon">
+          <h1>The Ultimate Navigation App for</h1>
+        </div>
+      </div>
+
+      <div class="grid-container gap-space-5">
+        <div class="col-span-full">
+          <h1 class="font-medium mb-space-3">Visual Impairments</h1>
+
+          <p>Join a vibrant community of over 3 million users and start your journey into
+            independant navigation.</p>
+        </div>
+
+        <button class="col-span-2 bg-secondary text-text-inverse px=space-2 py-space-2 rounded-lg">Join for
+          Free</button>
+
+        <div class="col-span-full flex gap-space-4">
+          <img src="images/app_store.png" alt="app_store">
+          <img src="images/play_store.png" alt="play_store">
+        </div>
+      </div>
+    </section>
+
+    <section class="grid-container">
+      <div class="col-span-full bg-border rounded-xl">
+        <h1>How it works</h1>
+        <video src="videos/mobile_app_screen_recording.mov"></video>
+      </div>
     </section>
   </main>
 
