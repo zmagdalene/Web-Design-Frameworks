@@ -22,19 +22,21 @@
         <h3>See</h3>
       </div>
 
-      <div class="flex items-center gap-space-2">
+      <div class="relative">
+      <button class="flex items-center gap-space-2" onclick="document.getElementById('dropdown').classList.toggle('hidden')">
         <h3>Menu</h3>
         <img src="images/menu.svg" alt="menuBars">
+      </button>
       </div>
 
-      <div class="hidden flex">
-        <div class="flex">
-          <p>Explore</p>
-          <p>Features</p>
-          <p>Routes</p>
+      <div id="dropdown" class="hidden absolute top-1/2 right-space-2 bg-primary p-space-4 border border-border rounded-xl shadow-lg">
+        <div class="flex flex-col gap-space-1">
+          <a>Explore</a>
+          <a>Features</a>
+          <a>Routes</a>
         </div>
 
-        <div class="flex gap-space-5">
+        <div class="flex flex-col items-start gap-space-1">
           <button>Get App</button>
           <button>SignUp</button>
         </div>
@@ -45,7 +47,7 @@
   <main class="min-h-screen">
     <section class="min-h-screen">
       <div class="bg-[url('/images/hero.png')] bg-center bg-no-repeat bg-top w-full h-[50vh] flex items-end">
-        <div class="bg-white w-[80vw] pl-space-4 rounded-t-4xl pt-space-2">
+        <div class="bg-white w-[90vw] sm:w-[80vw] pl-space-4 lg:pl-space-8 rounded-t-4xl pt-space-4 pr-space-2">
           <img src="images/logoIcon.svg" alt="logoIcon">
           <h1>The Ultimate Navigation App for</h1>
         </div>
@@ -59,21 +61,28 @@
             independant navigation.</p>
         </div>
 
-        <button class="col-span-2 bg-secondary text-text-inverse px=space-2 py-space-2 rounded-lg">Join for
+        <button class="col-span-2 lg:col-span-3 shop-button">Join for
           Free</button>
 
-        <div class="col-span-full flex gap-space-4">
-          <img src="images/app_store.png" alt="app_store">
-          <img src="images/play_store.png" alt="play_store">
+        <div class="col-span-full lg:col-start-1 lg:col-span-3 flex gap-space-4">
+          <img src="images/app_store.png" alt="app_store" class="flex-1 min-w-0 h-auto">
+          <img src="images/play_store.png" alt="play_store" class="flex-1 min-w-0 h-auto">
         </div>
       </div>
     </section>
 
     <section class="grid-container">
-      <div class="col-span-full bg-border rounded-xl">
-        <h1>How it works</h1>
-        <video src="videos/mobile_app_screen_recording.mov"></video>
+      <div class="col-span-full grid justify-items-center gap-space-4 bg-border rounded-xl p-space-4">
+        <h1>Navigation, simple.</h1>
+
+        <video src="videos/hero.mov" class="rounded-[11.65vw] md:rounded-[10vw] lg:rounded-[8vw]" autoplay muted loop playinline></video>
+
+        <button class="bg-secondary text-text-inverse px-space-4 py-space-2 rounded-4xl">Download the App</button>
       </div>
+    </section>
+
+    <section>
+      <div></div>
     </section>
   </main>
 

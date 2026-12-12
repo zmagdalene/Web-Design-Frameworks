@@ -5,11 +5,11 @@
 @theme {
   --font-display: "Inter", sans-serif;
 
-  --text-h1: 31.1px;
-  --text-h2: 31.1px;
+  --text-h1: 26px;
+  --text-h2: 22px;
   --text-h3: 21.6px;
-  --text-body: 18px;
-  --text-button: 24.4px;
+  --text-body: 16px;
+  --text-button: 18px;
 
   --color-primary: #FFFFFF;
   --color-primary-inverse: #202833;
@@ -104,6 +104,10 @@
   --color-error: #FFFFFF;
 }
 
+@utility store-button {
+  @apply bg-secondary text-text-inverse p-space-2 rounded-3xl flex-1 min-w-0 h-auto;
+}
+
 :root {
   --rule: 1.5px;
 }
@@ -114,6 +118,17 @@
     repeat(4, minmax(0, 1fr));
   column-gap: 8px;
   padding-inline: 24px;
+}
+
+@media (min-width: 640px) {
+  :root {
+    --text-h1: 31.1px;
+    --text-h2: 31.1px;
+    --text-h3: 21.6px;
+    --text-body: 18px;
+    --text-button: 24.4px;
+
+  }
 }
 
 @media (min-width: 768px) {
