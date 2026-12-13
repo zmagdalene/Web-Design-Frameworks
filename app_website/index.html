@@ -14,7 +14,7 @@
 </head>
 
 <body class="bg-white">
-  <header class="bg-white px-space-4 sticky top-0">
+  <header class="bg-white px-space-4 sticky top-0 z-10">
     <nav class="flex justify-between h-space-9">
       <div class="flex items-center">
         <img src="images/logo.svg" alt="logo" class="w-space-6">
@@ -22,14 +22,16 @@
         <h3>See</h3>
       </div>
 
-      <div class="relative">
-      <button class="flex items-center gap-space-2" onclick="document.getElementById('dropdown').classList.toggle('hidden')">
-        <h3>Menu</h3>
-        <img src="images/menu.svg" alt="menuBars">
-      </button>
+      <div class="relative flex slef-center">
+        <button class="flex items-center gap-space-2"
+          onclick="document.getElementById('dropdown').classList.toggle('hidden')">
+          <h3>Menu</h3>
+          <img src="images/menu.svg" alt="menuBars">
+        </button>
       </div>
 
-      <div id="dropdown" class="hidden absolute top-1/2 right-space-2 bg-primary p-space-4 border border-border rounded-xl shadow-lg">
+      <div id="dropdown"
+        class="hidden absolute top-1/2 right-space-2 bg-primary p-space-4 border border-border rounded-xl shadow-lg">
         <div class="flex flex-col gap-space-1">
           <a>Explore</a>
           <a>Features</a>
@@ -61,7 +63,7 @@
             independant navigation.</p>
         </div>
 
-        <button class="col-span-2 lg:col-span-3 shop-button">Join for
+        <button class="col-span-2 lg:col-span-3 button-fill">Join for
           Free</button>
 
         <div class="col-span-full lg:col-start-1 lg:col-span-3 flex gap-space-4">
@@ -75,18 +77,140 @@
       <div class="col-span-full grid justify-items-center gap-space-4 bg-border rounded-xl p-space-4">
         <h1>Navigation, simple.</h1>
 
-        <video src="videos/hero.mov" class="rounded-[11.65vw] md:rounded-[10vw] lg:rounded-[8vw]" autoplay muted loop playinline></video>
+        <video src="videos/hero.mov" class="rounded-[11.65vw] md:rounded-[10vw] lg:rounded-[8vw]" autoplay muted loop
+          playinline></video>
 
-        <button class="bg-secondary text-text-inverse px-space-4 py-space-2 rounded-4xl">Download the App</button>
+        <button class="button-fill px-space-4">Download the App</button>
       </div>
     </section>
 
-    <section>
-      <div></div>
+    <section class="grid-container mt-space-10 relative gap-[20vw] sm:gap-[12.5vw]">
+      <img src="images/route_section.png" alt="route_section" class="absolute">
+
+      <div class="col-span-full z-5">
+        <svg viewBox="0 0 400 180" class="w-full overflow-visible" fill="none" aria-hidden="true">
+          <!-- Background route -->
+          <path d="M50 140 C70 140 65 30 145 45 S230 150 290 90 S350 30 363 79" stroke="#FA6400" stroke-width="5"
+            stroke-linecap="round" opacity=".25" />
+
+          <!-- Animated route -->
+          <path pathLength="1" class="route-animation" d="M50 140 C70 140 65 30 145 45 S230 150 290 90 S350 30 363 79"
+            stroke="#FA6400" stroke-width="5" stroke-linecap="round" />
+
+          <g transform="translate(50,145) scale(0.5)">
+            <path d="M0 -20
+       C-11 -20 -18 -12 -18 -2
+       C-18 10 0 25 0 25
+       C0 25 18 10 18 -2
+       C18 -12 11 -20 0 -20Z" fill="#FA6400" />
+            <circle cx="0" cy="-3" r="6" fill="white" />
+          </g>
+        </svg>
+      </div>
+
+      <div class="col-span-full">
+        <div class="flex flex-col gap-space-4">
+          <h1 class="uppercase font-semibold">Get to where You need to Go</h1>
+
+          <p>Getting around shouldn't have to be complicated. Our navigation app is designed to make exploring the world
+            easier for people with visual impairments, offering accessible routes, clear guidance and a more independent
+            way to travel. Whether you're heading somewhere familiar or discovering somewhere new, find your way with
+            greater confidence, one journey at a time.</p>
+
+          <button class="button-fill px-space-4 w-fit bg-accent">Sign up now</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="mt-space-10 gap-space-7 flex flex-col gap-space-5">
+      <h1 class="mb-space-5 uppercase font-semibold ml-space-4">So many features</h1>
+
+      <div class="flex gap-space-4">
+        <div class="ml-space-4">
+          <h3 class="font-medium">Uncluttered, minimalist design</h3>
+          <p class="font-normal">Choose your transportation mode.</p>
+        </div>
+
+        <img src="images/Home.png" alt="Home" class="w-fit h-[50vh]">
+      </div>
+
+      <div class="col-span-full flex gap-space-4">
+        <img src="images/Destinations.png" alt="Destinations" class="w-fit h-[50vh]">
+        <div>
+          <h3 class="font-medium">Simple Destinations</h3>
+          <p class="font-normal">Choose your most frequented travel routes.</p>
+        </div>
+      </div>
+
+      <div class="flex gap-space-4">
+        <div class="ml-space-4">
+          <h3 class="font-medium">Clearly labelled actions</h3>
+          <p class="font-normal">Follow a specified path.</p>
+        </div>
+
+        <img src="images/Route_Preview.png" alt="Route_Preview" class="w-fit h-[50vh]">
+      </div>
+
+      <div class="col-span-full flex gap-space-4">
+        <img src="images/Route_Navigation.png" alt="Route_Navigation" class="w-fit h-[50vh]">
+        <div>
+          <h3 class="font-medium">Sharp Displays</h3>
+          <p class="font-normal">Voice navigation + clear route displays.</p>
+        </div>
+      </div>
+
+      <div class="flex gap-space-4">
+        <div class="ml-space-4">
+          <h3 class="font-medium">Customisation</h3>
+          <p class="font-normal">App Accessiblity Feautres.</p>
+        </div>
+
+        <img src="images/Accessibility.png" alt="Accessibility" class="w-fit h-[50vh]">
+      </div>
+
+      <div class="mx-space-4 mt-space-5 flex gap-space-4">
+        <img src="images/app_store.png" alt="app_store" class="flex-1 min-w-0 h-auto">
+        <img src="images/play_store.png" alt="play_store" class="flex-1 min-w-0 h-auto">
+      </div>
+    </section>
+
+    <section class="bg-secondary mt-space-10 px-space-2 py-space-5">
+      <div class="gird-container justify-items-center">
+        <h1 class="font-bold text-text-inverse">Your Choice.</h1>
+
+        <img src="images/ACM's.png" alt="ACM's" class="my-space-4">
+
+        <h2 class="font-bold text-text-inverse">Alternative Colour Modes.</h2>
+      </div>
     </section>
   </main>
 
-  <footer>
+  <footer class="grid-container py-space-5">
+    <h2 class="col-span-full mb-space-3 font-semibold">Find out more</h2>
+
+    <ul class="col-span-2">
+      <li>
+        <a href="#">About us</a>
+      </li>
+      <li>
+        <a href="#">Our Jounrey</a>
+      </li>
+      <li>
+        <a href="#">Additional features</a>
+      </li>
+    </ul>
+
+    <ul class="col-span-2">
+      <li>
+        <a href="#">About us</a>
+      </li>
+      <li>
+        <a href="#">Our Jounrey</a>
+      </li>
+      <li>
+        <a href="#">Additional features</a>
+      </li>
+    </ul>
   </footer>
 </body>
 
