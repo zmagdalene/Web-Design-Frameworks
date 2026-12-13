@@ -8,6 +8,7 @@
   --text-h1: 26px;
   --text-h2: 22px;
   --text-h3: 21.6px;
+  --text-h4: 18px;
   --text-body: 16px;
   --text-button: 18px;
 
@@ -47,6 +48,8 @@
     font-size: var(--text-body);
     font-weight: 500;
     line-height: normal;
+    background-color: var(--color-primary);
+    color: var(--color-text);
   }
 
   h1 {
@@ -64,9 +67,18 @@
     font-weight: 300;
   }
 
+  h3 {
+    font-size: var(--text-h4);
+    font-weight: 300;
+  }
+
   button {
     font-size: var(--text-button);
     font-weight: 600;
+  }
+
+  a:hover {
+    color: var(--color-accent);
   }
 }
 
@@ -83,7 +95,7 @@
   --color-secondary-inverse: #000000;
   --color-tertiary: #969696;
   --color-accent: #FA6400;
-  --color-border: #E9E9E9;
+  --color-border: #595959;
   --color-text: #FFFFFF;
   --color-text-muted: #969696;
   --color-text-inverse: #000000;
@@ -91,21 +103,22 @@
 }
 
 [data-theme="contrast"] {
-  --color-primary: #363636;
+  --color-primary: #000000;
   --color-primary-inverse: #FFFFFF;
   --color-secondary: #FFFFFF;
   --color-secondary-inverse: #FFFFFF;
-  --color-tertiary: #FFFFFF;
-  --color-accent: #FFFFFF;
-  --color-border: #FFFFFF;
-  --color-text: #000000;
-  --color-text-muted: #FFFFFF;
-  --color-text-inverse: #FFFFFF;
-  --color-error: #FFFFFF;
+  --color-tertiary: #969696;
+  --color-accent: #FA6400;
+  --color-border: #202833;
+  --color-text: #FFFFFF;
+  --color-text-muted: #969696;
+  --color-text-inverse: #000000;
+  --color-error: #FF0000;
 }
 
 @utility button-fill {
-  @apply bg-secondary text-text-inverse p-space-2 rounded-3xl flex-1 min-w-0 h-auto;
+  @apply bg-secondary text-text-inverse px-space-4 py-space-2 rounded-3xl flex-1 min-w-0 h-auto;
+  @apply hover:bg-accent;
 }
 
 :root {
@@ -125,6 +138,7 @@
     --text-h1: 31.1px;
     --text-h2: 31.1px;
     --text-h3: 21.6px;
+    --text-h4: 20px;
     --text-body: 18px;
     --text-button: 24.4px;
 
@@ -132,31 +146,30 @@
 }
 
 @media (min-width: 768px) {
-  :root {
-    .grid-container {
-      display: grid;
-      grid-template-columns:
-        repeat(8, minmax(0, 1fr));
-      column-gap: 16px;
-      padding-inline: 32px;
-    }
+  .grid-container {
+    display: grid;
+    grid-template-columns:
+      repeat(8, minmax(0, 1fr));
+    column-gap: 16px;
+    padding-inline: 32px;
   }
 }
 
 @media (min-width: 1024px) {
-  :root {
-    .grid-container {
-      display: grid;
-      grid-template-columns:
-        repeat(12, minmax(0, 1fr));
-      column-gap: 24px;
-      padding-inline: 64px;
-    }
+  .grid-container {
+    display: grid;
+    grid-template-columns:
+      repeat(12, minmax(0, 1fr));
+    column-gap: 24px;
+    padding-inline: 64px;
+  }
 
+  :root {
     --text-display: 80px;
     --text-h1: 58.1px;
     --text-h2: 37.6px;
     --text-h3: 30.3px;
+    --text-h3: 20.3px;
     --text-button: 24.4px;
     --text-body: 19.6px;
   }
@@ -175,5 +188,5 @@
 .route-animation {
   stroke-dasharray: 1;
   stroke-dashoffset: 1;
-  animation: draw-route 3s ease-in-out forwards;
+  animation: draw-route 3s ease-in-out infinite;
 }
