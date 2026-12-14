@@ -177,7 +177,7 @@
 
 @keyframes draw-route {
   from {
-    stroke-dashoffset: 1;
+    stroke-dashoffset: -1;
   }
 
   to {
@@ -187,7 +187,6 @@
 
 .route-animation {
   stroke-dasharray: 1;
-  stroke-dashoffset: 0;
+  stroke-dashoffset: -1;
   animation: draw-route 3s ease-in-out infinite;
-  animation-direction: reverse;
 }
