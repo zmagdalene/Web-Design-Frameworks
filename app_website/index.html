@@ -166,20 +166,21 @@
 
     <section class="grid-container">
       <div
-        class="col-span-full grid justify-items-center content-center gap-space-3 bg-border rounded-xl p-space-4 h-screen">
+        class="col-span-full min-w-0 grid justify-items-center content-center gap-space-3 bg-border rounded-xl p-space-4 h-screen">
 
         <h1>Navigation, simple.</h1>
 
-        <video src="videos/hero.mov"
-          class="w-fit max-w-full max-h-[65vh] h-auto object-contain border-5 lg:border-15 border-black rounded-4xl"
-          autoplay muted loop playsinline></video>
+        <div
+          class="w-[280px] lg:w-[350px] h-[450px] lg:h-[550px] border-[6px] lg:border-[12px] border-black rounded-4xl overflow-hidden">
+          <video src="videos/hero.mov" class="w-full h-full object-cover" autoplay muted loop playsinline></video>
+        </div>
 
         <a href="login.html" class="button-fill">Download the App</a>
 
       </div>
     </section>
 
-    <section class="grid-container mt-space-10 relative gap-[20vw]">
+    <section class="grid-container mt-space-10 relative isolate gap-[20vw] sm:gap-[12.5vw] overflow-hidden">
       <img src="images/route_section.png" alt="route_section"
         class="absolute inset-0 top-0 w-full h-fit object-contain -z-10">
 
